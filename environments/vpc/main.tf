@@ -10,7 +10,7 @@ module "VPC" {
   log_destination      = var.log_destination
   log_destination_type = var.log_destination_type
   vpc_name             = var.vpc_name
-  region               = var.region
-  #my_region = var.my_region
+  #region               = var.region
+  my_region = var.my_region
 }
 

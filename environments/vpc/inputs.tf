@@ -13,8 +13,8 @@ variable "public_cidr" {
 }
 
 variable "region" {
-  type = string
-  default = "us-east-1"
+  type = list(string)
+  default = ["us-east-1", "eu-central-1", "us-west-2"]
 }
 
 variable "environment" {
