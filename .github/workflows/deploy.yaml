@@ -44,9 +44,9 @@ jobs:
 
       - name: configure Jfrog credentials
         uses: StudistCorporation/actions-setup-terraform-credentials@v1.0.0
-        with:
-          token: ${{ secrets.JF_TOKEN }}
-          hostname: ${{ secrets.JF_URL }}
+        #with:
+          #token: ${{ secrets.JF_TOKEN }}
+          #hostname: ${{ secrets.JF_URL }}
 
       #- name: init
       - name: Terraform Init
