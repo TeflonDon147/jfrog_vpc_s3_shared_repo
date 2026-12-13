@@ -18,4 +18,4 @@ jobs:
     secrets:
       CI_ROLE: ${{ secrets.CI_ROLE }}
       JF_TOKEN: ${{ secrets.JFROQ_ARTIFECTORY_ACCESS_TOKEN }}
-      JF_URL: ${{ secrets.JFROQ_URL }}
+      JF_URL: ${{ secrets.JFROG_URL }}
