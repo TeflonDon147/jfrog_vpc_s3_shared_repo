@@ -48,9 +48,21 @@ jobs:
           token: ${{ secrets.JF_TOKEN }}
           hostname: ${{ secrets.JF_URL }}
 
-      - name: init
+      #- name: init
+      - name: Terraform Init
+        env:
+          TF_TOKEN_teflon_jfrog_io: ${{ secrets.JF_TOKEN }}
         run: terraform init
+        #run: terraform init
       - name: Terraform format
+      - name: Inspect Terraform CLI configuration
+        run: |
+              echo "Checking Terraform CLI configuration"
+              if [ -f ~/.terraformrc ]; then
+               sed -E 's/(token[[:space:]]*=[[:space:]]*).*/\1"REDACTED"/' ~/.terraformrc
+               else
+                  echo "No ~/.terraformrc file found"
+               fi
         run: terraform fmt -recursive
       - name: Validate
         run: terraform validate
