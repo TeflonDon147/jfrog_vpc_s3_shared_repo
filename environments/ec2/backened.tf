@@ -5,10 +5,11 @@ terraform {
       version = "5.81.0"
     }
   }
+
   backend "s3" {
-    bucket = "maya-diana-bucket"
-    key    = "iam/terraform.tfstate"
-    region = "us-east-1"
+    bucket         = "maya-diana-bucket"
+    key            = "jfroq/terraform.tfstate"
+    region         = "us-east-1"
     #dynamodb_table = "teflon_lock"
   }
 }
