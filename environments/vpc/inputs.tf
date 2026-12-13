@@ -12,12 +12,10 @@ variable "public_cidr" {
   default = ["10.0.23.0/24", "10.0.44.0/24"]
 }
 
-/*variable "region" {
+variable "region" {
   type = list(string)
   default = ["us-east-1", "eu-central-1", "us-west-2"]
 }
-
- */
 
 variable "environment" {
   type = list(string)
@@ -29,7 +27,7 @@ variable "cidr_block" {
   default = "10.0.0.0/16"
 }
 
-variable "region" {
+variable "my_region" {
   type = string
   default = "us-east-1"
 }
