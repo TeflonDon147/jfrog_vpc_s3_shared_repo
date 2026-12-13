@@ -32,12 +32,12 @@ jobs:
 
       - uses: StudistCorporation/actions-setup-terraform-credentials@v1.0.0
         with:
-          token: ${{ secrets.JFROQ_ARTIFECTORY_ACCESS_TOKEN }}
-          hostname: ${{ secrets.JFROG_URL }}
+          token: ${{ secrets.JF_TOKEN }}
+          hostname: ${{ secrets.JF_URL }}
       - name: init
         run: terraform init
       - name: Terraform format
-        run: terraform fmt
+        run: terraform fmt -recursive
       - name: Validate
         run: terraform validate
       - name: Plan
